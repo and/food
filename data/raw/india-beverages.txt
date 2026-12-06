@@ -1,0 +1,117 @@
+Aam panna|beverage||v
+Aamras|beverage||v
+Bela Pana|beverage|Odisha|v
+Banta soda|beverage||v
+Buransh|beverage|Uttarakhand|v
+Doodh soda|beverage||v
+Ela neeru / karikku|beverage||v
+Fuljar soda|beverage||v
+Gaajar ka doodh|beverage||v
+Ganne ka ras|beverage||v
+Gud-nimbu sharbat|beverage||v
+Jal-jeera|beverage||v
+Jigarthanda|beverage|Madurai, Tamil Nadu|v
+Kahwah|beverage|Jammu and Kashmir|v
+Kala Khatta|beverage||v
+Jeera Masala soda|beverage||v
+Kanji|beverage||v
+Karela juice|beverage||v
+Kesar kasturi|beverage||v
+Khas Khas drink|beverage||v
+Khus sharbat|beverage||v
+Kokum sharbat|beverage||v
+Kulukki sharbat|beverage||v
+Liyo|beverage||v
+Mosambi juice|beverage||v
+Nimbu Paani|beverage||v
+Nannaari sharbat|beverage|Tamil Nadu|v
+Nariyal Pani|beverage||v
+Neera|beverage||v
+Ookali|beverage|Western India|v
+Paan Juice|beverage||v
+Paan Thandai|beverage||v
+Panakam|beverage||v
+Paneer soda|beverage||v
+Phalsa sharbat|beverage||v
+Pudina sharbat|beverage||v
+Ramula|beverage||v
+Rasna|beverage||v
+Rooh Afza|beverage||v
+Sakar-loung Pani|beverage|Gujarat, Rajasthan|v
+Sattu paani|beverage|East India|v
+Saunf paani|beverage|Gujarat|v
+Sharbat|beverage||v
+Shikanjvi|beverage||v
+Solkadhi|beverage||v
+Sugandha water|beverage||v
+Tanka Toraani|beverage|Odisha|v
+Badam milk|beverage||v
+Kesar milk|beverage||v
+Rose milk|beverage||v
+Sugandha milk|beverage||v
+Ambil|beverage|Maharashtra, Karnataka|v
+Buttermilk|beverage||v
+Chai with cream|beverage||v
+Haldi doodh|beverage||v
+Lassi|beverage|Northern India|v
+Salted lassi|beverage||v
+Sweet lassi|beverage||v
+Banarasi Lassi|beverage|Varanasi, Uttar Pradesh|v
+Patiala lassi|beverage|Patiala, Punjab|v
+Mastaani|beverage|Pune, Maharashtra|v
+Sharjah Shake|beverage||v
+Sambaram|beverage|Kerala|v
+Thandai|beverage||v
+Bhang thandai|beverage||v
+Bhang lassi|beverage||v
+Indian filter coffee|beverage||v
+Instant coffee|beverage||v
+Assam tea|beverage|Assam|v
+Ayurvedic teas|beverage||v
+Herbal teas|beverage||v
+Temi tea|beverage|Sikkim|v
+Darjeeling tea|beverage|West Bengal|v
+Balma green tea|beverage||v
+Berinag tea|beverage||v
+Black tea|beverage||v
+Green tea|beverage||v
+Seven-colour tea|beverage||v
+Irani chai|beverage||v
+Kangra tea|beverage||v
+Masala chai|beverage||v
+Noon chai|beverage||v
+Nilgiri tea|beverage||v
+Tulsi tea|beverage||v
+Milk tea|beverage||v
+Butter tea|beverage|Ladakh, Sikkim, Arunachal Pradesh|v
+Elaichi tea|beverage||v
+Ginger tea|beverage||v
+Lemon tea|beverage||v
+Tejpatta tea|beverage||v
+Feni|beverage|Goa|v
+Handia|beverage|Jharkhand, Bihar, Odisha, Madhya Pradesh, Chhattisgarh|v
+Desi daru|beverage||v
+Bangla|beverage|West Bengal|v
+Akani|beverage|Tamil Nadu|v
+Apo|beverage|Arunachal Pradesh|v
+Arrack|beverage|Kerala|v
+Bitchi|beverage|Meghalaya|v
+Chhaang / Tongba|beverage|Sikkim|v
+Cholai|beverage||v
+Chuak|beverage|Tripura|v
+Gudamaba|beverage|Hyderabad|v
+Hariya|beverage||v
+Kaid Um|beverage|Meghalaya|v
+Kallu|beverage|Kerala|v
+Kodo Ko Jaanr|beverage||v
+Laopani / Haanj|beverage|Assam|v
+Rohi|beverage|Assam|v
+Lugdi|beverage|Himachal Pradesh|v
+Mahua|beverage|Central India|v
+Mandia pej|beverage|Odisha|v
+Manri|beverage|Mithila, Bihar|v
+Sekmai|beverage|Manipur|v
+Sonti|beverage||v
+Sulai|beverage||v
+Sunda Kanji|beverage|Tamil Nadu|v
+Sura|beverage||v

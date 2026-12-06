@@ -1,0 +1,13 @@
+{
+  "name": "food",
+  "version": "0.1.0",
+  "description": "Food of the Indian subcontinent: Wikipedia-seeded dish database where people vote on the foods they love, by where they are from and where they live.",
+  "private": true,
+  "engines": { "node": ">=22.13" },
+  "scripts": {
+    "start": "node --disable-warning=ExperimentalWarning server/index.js",
+    "seed": "node scripts/build-seed.js",
+    "demo": "node --disable-warning=ExperimentalWarning scripts/seed-demo.js && FOOD_DB=data/demo.db npm start",
+    "test": "node --disable-warning=ExperimentalWarning --test test/queries.test.js"
+  }
+}

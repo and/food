@@ -1,0 +1,142 @@
+Balochi sajji|main|Balochistan|?
+Mutton rosh|main|Balochistan|?
+Dampukht|main|Balochistan|?
+Kabuli palaw|rice|Khyber Pakhtunkhwa|?
+Bannu pulao|rice|Khyber Pakhtunkhwa|?
+Chapli kabab|main|Khyber Pakhtunkhwa|?
+Tika|main|Khyber Pakhtunkhwa|?
+Mutton karahi|main|Khyber Pakhtunkhwa|?
+Kalli|main|Chitral|?
+Ghalmandi|bread|Chitral|?
+Chamborogh|beverage|Chitral|?
+Bilili|bread|Kalash|?
+Jã'u|bread|Kalash|?
+Kurau|bread|Kalash|?
+Kunna gosht|main|Northern Punjab|?
+Hareesa|main|Northern Punjab|?
+Kofta curry|main|Northern Punjab|?
+Roghni naan|bread|Northern Punjab|?
+Murgh pulao|rice|Punjab|?
+Mutton pulao|rice|Punjab|?
+Beef pulao|rice|Punjab|?
+Saag|side|Punjab|?
+Makai roti|bread|Punjab|?
+Paye|main|Punjab|?
+Kharoray|main|Punjab|?
+Murgh cholay|main|Punjab|?
+Lassi|beverage|Punjab|?
+Nihari|main|Punjab|?
+Haleem|main|Punjab|?
+Karahi gosht|main|Punjab|?
+Sohbat|main|Saraiki regions|?
+Makai da sitta|side|Saraiki regions|?
+Saraiki sajji|main|Saraiki regions|?
+Cholistani pulao|rice|Saraiki regions|?
+Sohanjrra'n (moringa flowerbud curry)|side|Saraiki regions|?
+Multani halwa|dessert|Saraiki regions|?
+Phikka khoya|dessert|Saraiki regions|?
+Sindhi biryani|rice|Sindh|?
+Karhi|main|Sindh|?
+Daal pakwan|breakfast|Sindh|?
+Palo fish|main|Sindh|?
+Bhugal gosht|main|Sindh|?
+Bun kebab|street food|Karachi|?
+Chapshuro|bread|Gilgit-Baltistan|?
+Mumtu|main|Gilgit-Baltistan|?
+Thukpa|main|Gilgit-Baltistan|?
+Kelawo|dessert|Ghizer|?
+Buckwheat bread|bread|Hunza|?
+Rosehip oil bread|bread|Hunza|?
+Almond bread|bread|Hunza|?
+Rogan josh|main|Azad Jammu and Kashmir|?
+Yakhni|main|Azad Jammu and Kashmir|?
+Goshtaba|main|Azad Jammu and Kashmir|?
+Rista|main|Azad Jammu and Kashmir|?
+Pahari-style mutton curry|main|Azad Jammu and Kashmir|?
+Dum aloo|side|Azad Jammu and Kashmir|?
+Bakarkhani|bread|Azad Jammu and Kashmir|?
+Noon chai|beverage|Azad Jammu and Kashmir|?
+Kahwah|beverage|Azad Jammu and Kashmir|?
+Aloo gosht|main||?
+Korma|main||?
+Baingan bartha|side||?
+Sarson da saag|side||?
+Aloo mutter|side||?
+Chicken karahi|main||?
+Qeema|main||?
+Seekh kebab|street food||?
+Chicken tikka|main||?
+Shami kebab|snack||?
+Daal|side||?
+Channa|side||?
+Channa chaat|snack||?
+Daal chawaal|main||?
+Rajma|side|Punjab|?
+Lobia|side|Punjab|?
+Chana pulao|rice|Punjab|?
+Matar pulao|rice||?
+Yakhni pulao|rice||?
+Biryani|rice||?
+Lahori biryani|rice|Lahore|?
+Tahiri|rice||?
+Naan|bread||?
+Peshawari naan|bread|Peshawar|?
+Kandahari naan|bread|Western Pakistan|?
+Kulcha|bread|Punjab|?
+Puri|breakfast||?
+Paratha|bread|Punjab|?
+Aloo paratha|breakfast||?
+Mooli paratha|bread||?
+Qeemah paratha|bread||?
+Ofrata|bread|Sindh|?
+Chokundo|bread|Sindh|?
+Trikundo|bread|Sindh|?
+Busri|dessert|Sindh and Saraiki|?
+Bajray ki roti|bread|Punjab and Sindh|?
+Chawaran ji mani|bread|Sindh|?
+Roti|bread||?
+Sheermal|bread||?
+Taftan|bread||?
+Chapati|bread||?
+Romali roti|bread||?
+Makki ki roti|bread||?
+Peshawari ice cream|dessert||?
+Sheer khurma|dessert||?
+Qulfi|dessert||?
+Falooda|dessert||?
+Kheer|dessert||?
+Firni|dessert||?
+Zarda|dessert||?
+Shahi tukray|dessert||?
+Rabri|dessert||?
+Gulab jamun|dessert||?
+Barfi|dessert||?
+Ras malai|dessert||?
+Kalakand|dessert||?
+Jalebi|dessert||?
+Panjiri|dessert||?
+Hubshee|dessert||?
+Gajar ka halwa|dessert||?
+Sohan halvah|dessert||?
+Ugham halwo|dessert|Sindh|?
+Sindhi halwo|dessert|Sindh|?
+Seero|dessert|Sindh|?
+Baklava|dessert||?
+Seviyaan kheer|dessert||?
+Gajraila|dessert||?
+Samosa|snack||?
+Pakora|snack||?
+Halwa puri|breakfast||?
+Chaat|snack||?
+Chai|beverage||?
+Doodh pati chai|beverage||?
+Butter tea|beverage|Gilgit-Baltistan and Chitral|?
+Sabz chai|beverage|Khyber Pakhtunkhwa|?
+Sulaimani chai|beverage||?
+Baraf gola|beverage||?
+Limu pani|beverage||?
+Qehwa|beverage||?
+Sherbet|beverage||?
+Sugarcane juice|beverage||?
+Thadal|beverage|Sindh|?
+Pakistani pickle|condiment||?

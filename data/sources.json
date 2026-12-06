@@ -1,0 +1,123 @@
+[
+  {
+    "id": "india-sweets",
+    "title": "List of Indian sweets and desserts",
+    "url": "https://en.wikipedia.org/wiki/List_of_Indian_sweets_and_desserts",
+    "historyUrl": "https://en.wikipedia.org/w/index.php?title=List_of_Indian_sweets_and_desserts&action=history",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "country": "India",
+    "copyFetched": "2026-11-30",
+    "entriesRead": 106
+  },
+  {
+    "id": "india-beverages",
+    "title": "List of Indian beverages",
+    "url": "https://en.wikipedia.org/wiki/List_of_Indian_beverages",
+    "historyUrl": "https://en.wikipedia.org/w/index.php?title=List_of_Indian_beverages&action=history",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "country": "India",
+    "copyFetched": "2026-07-25",
+    "entriesRead": 114
+  },
+  {
+    "id": "india-breads",
+    "title": "List of Indian breads",
+    "url": "https://en.wikipedia.org/wiki/List_of_Indian_breads",
+    "historyUrl": "https://en.wikipedia.org/w/index.php?title=List_of_Indian_breads&action=history",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "country": "India",
+    "copyFetched": "2026-07-25",
+    "entriesRead": 61
+  },
+  {
+    "id": "india-dishes",
+    "title": "List of Indian dishes",
+    "url": "https://en.wikipedia.org/wiki/List_of_Indian_dishes",
+    "historyUrl": "https://en.wikipedia.org/w/index.php?title=List_of_Indian_dishes&action=history",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "country": "India",
+    "copyFetched": "2026-10-26",
+    "entriesRead": 305
+  },
+  {
+    "id": "pakistan-dishes",
+    "title": "List of Pakistani dishes",
+    "url": "https://en.wikipedia.org/wiki/List_of_Pakistani_dishes",
+    "historyUrl": "https://en.wikipedia.org/w/index.php?title=List_of_Pakistani_dishes&action=history",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "country": "Pakistan",
+    "copyFetched": "2026-11-30",
+    "entriesRead": 141
+  },
+  {
+    "id": "bangladesh-dishes",
+    "title": "List of Bangladeshi dishes",
+    "url": "https://en.wikipedia.org/wiki/List_of_Bangladeshi_dishes",
+    "historyUrl": "https://en.wikipedia.org/w/index.php?title=List_of_Bangladeshi_dishes&action=history",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "country": "Bangladesh",
+    "copyFetched": "2026-10-26",
+    "entriesRead": 63
+  },
+  {
+    "id": "srilanka-dishes",
+    "title": "Sri Lankan cuisine",
+    "url": "https://en.wikipedia.org/wiki/Sri_Lankan_cuisine",
+    "historyUrl": "https://en.wikipedia.org/w/index.php?title=Sri_Lankan_cuisine&action=history",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "country": "Sri Lanka",
+    "copyFetched": "2026-11-30",
+    "entriesRead": 70
+  },
+  {
+    "id": "nepal-dishes",
+    "title": "Nepalese cuisine",
+    "url": "https://en.wikipedia.org/wiki/Nepalese_cuisine",
+    "historyUrl": "https://en.wikipedia.org/w/index.php?title=Nepalese_cuisine&action=history",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "country": "Nepal",
+    "copyFetched": "2026-11-30",
+    "entriesRead": 93
+  },
+  {
+    "id": "bhutan-dishes",
+    "title": "Bhutanese cuisine",
+    "url": "https://en.wikipedia.org/wiki/Bhutanese_cuisine",
+    "historyUrl": "https://en.wikipedia.org/w/index.php?title=Bhutanese_cuisine&action=history",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "country": "Bhutan",
+    "copyFetched": "2026-11-23",
+    "entriesRead": 29
+  },
+  {
+    "id": "maldives-dishes",
+    "title": "Maldivian cuisine",
+    "url": "https://en.wikipedia.org/wiki/Maldivian_cuisine",
+    "historyUrl": "https://en.wikipedia.org/w/index.php?title=Maldivian_cuisine&action=history",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "country": "Maldives",
+    "copyFetched": "2026-11-09",
+    "entriesRead": 23
+  },
+  {
+    "id": "india-snacks",
+    "title": "List of snack foods from the Indian subcontinent",
+    "url": "https://en.wikipedia.org/wiki/List_of_snack_foods_from_the_Indian_subcontinent",
+    "historyUrl": "https://en.wikipedia.org/w/index.php?title=List_of_snack_foods_from_the_Indian_subcontinent&action=history",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "country": "India",
+    "copyFetched": "2026-11-30",
+    "entriesRead": 113
+  }
+]

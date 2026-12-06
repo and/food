@@ -1,0 +1,95 @@
+Dal-bhat-tarkari|main|Nepal-wide, Khas|?
+Dal|main|Nepal-wide|v
+Tarkari|side|Nepal-wide|v
+Achaar|condiment|Nepal-wide|?
+Gundruk ko achar|condiment|Nepal-wide|?
+Mula ko achar|condiment|Nepal-wide|?
+Papad|snack|Nepal-wide|v
+Sewai|dessert|Islamic-influenced|?
+Biryani|main|Islamic-influenced|?
+Dhindo|main|hills|v
+Ato|main|hills|v
+Chaurasi Byanjan|main|Nepal-wide|?
+Momo|street food|Himalayan|?
+Sel roti|bread|Nepal-wide|v
+Finni roti|bread|Nepal-wide|?
+Patre|snack|Nepal-wide|?
+Chow mein|street food|Nepal-wide|?
+Roti|bread|Nepal-wide|v
+Chapati|bread|Nepal-wide|v
+Sinki|condiment|Nepal-wide|?
+Dahi|side|Nepal-wide|v
+Masu|side|Nepal-wide|n
+Machha|side|Nepal-wide|n
+Kukhura|side|Nepal-wide|n
+Thukpa|main|Himalayan|?
+Laping|main|Himalayan|?
+Tongba|beverage|Himalayan, Limbu|?
+Jhol Momo|main|Himalayan|?
+Mokthuk|main|Himalayan|?
+Butter tea|beverage|Himalayan|v
+Tsampa|snack|Himalayan|v
+Chhurpi|snack|Thakali|v
+Timur-ko-choup|condiment|Thakali|?
+Gyang-to|side|Thakali|v
+Ghonghi|side|Tharu|n
+Bagiya|bread|Tharu|v
+Dhikri|bread|Tharu|v
+Maar|breakfast|Tharu|v
+Sidhara|side|Tharu|?
+Tarua|side|Madhesh|v
+Kwati|main|Newar|?
+Kachila|main|Newar|n
+Choila|main|Newar|n
+Pukala|main|Newar|n
+Wo|snack|Newar|v
+Paun kwa|side|Newar|?
+Swan puka|main|Newar|n
+Syen|main|Newar|n
+Mye|main|Newar|n
+Sapu mhicha|main|Newar|n
+Sanya khuna|side|Newar|n
+Dhau|dessert|Newar|v
+Sisabusa|dessert|Newar|v
+Mari|dessert|Newar|v
+Aamli achaar|condiment|Newar|v
+Thwon|beverage|Newar|v
+Aayla|beverage|Newar|?
+Yomari|dessert|Newar|?
+Chhwela|main|Newar|?
+Gwarcha|main|Newar|?
+Lapte bhoye|snack|Newar|?
+Kinema|side|Limbu|v
+Yangben|side|Limbu|v
+Wachipa|main|Lohorung|?
+Wamik|main|Lohorung|?
+Masikdaam|main|Lohorung|?
+Sibring|main|Lohorung|?
+Bawari|main|Lohorung|?
+Dhule achar|condiment|Lohorung|?
+Saruwa|main|Lohorung|?
+Chamre|main|Lohorung|?
+Dibu|main|Lohorung|?
+Pigeon pea daal|main|Madhesh|v
+Tharu dried fish dish|main|Tharu|n
+Tharu rice wine|beverage|Tharu|?
+Dalle Khursani pickle|condiment|Nepal-wide|?
+Tama|condiment|Nepal-wide|?
+Halwa|dessert|Nepal-wide|v
+Lal mohan|dessert|Nepal-wide|?
+Barfi|dessert|Nepal-wide|v
+Peda|dessert|Nepal-wide|v
+Khaja|snack|Nepal-wide|v
+Baji|snack|Nepal-wide|v
+Bhatmas|snack|Nepal-wide|v
+Lapsi|snack|Nepal-wide|v
+Samosa|snack||v
+Wai wai|snack|Nepal-wide|v
+Boiled corn with chilli pickle|snack|Nepal-wide|v
+Chiya|beverage|Nepal-wide|v
+Sarbat|beverage|Nepal-wide|v
+Mahi|beverage|Nepal-wide|v
+Raksi|beverage|Nepal-wide|?
+Jaand|beverage|Nepal-wide|v
+Nigaar|beverage|Himalayan|v
+Chhyaang|beverage|Himalayan|v

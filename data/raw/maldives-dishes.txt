@@ -1,0 +1,23 @@
+Mas huni|breakfast||n
+Mas riha|main||n
+Kukulhu riha|main||n
+Bis riha|main||v
+Garudhiya|main||n
+Kandu kukulhu|main||n
+Miruhulee boava|main||n
+Gulha|snack||n
+Masroshi|snack||n
+Kulhi (bokiba)|snack||n
+Kavaabu|snack||n
+Fathafolhi|snack||n
+Bajiyaa|snack||n
+Maskurolhi|condiment||n
+Rihaakuru|condiment||n
+Huni roshi|bread||v
+Roshi|bread||v
+Baipen|rice||?
+Ala|side||v
+Kattala|side||v
+Dandialuvi|side||v
+Bambukeyo|side||v
+Kashikeyo|snack||v

@@ -1,0 +1,113 @@
+Aam papad|snack||?
+Aappam|snack|Kerala, Tamil Nadu|?
+Ada|snack|Kerala|?
+Anarsa|snack|Maharashtra, Bihar|?
+Adhirasam|snack|Tamil Nadu, Karnataka|?
+Banana chips|snack||?
+Basundi|snack|Maharashtra, Gujarat, Karnataka|?
+Batata vada|street food|Maharashtra, Gujarat|v
+Bhaji|snack||?
+Bhajia|snack||?
+Bakarwadi|snack|Maharashtra, Gujarat, Rajasthan|?
+Bhelpuri|street food|Mumbai|?
+Bhoonja|snack|North India|?
+Bhuja|snack|Eastern India|?
+Bikaneri bhujia|snack|Bikaner, Rajasthan|?
+Bonda|snack|South India|?
+Boondi|snack|Rajasthan|?
+Anda Bhurji|snack||n
+Bhurji-Paneer|snack||?
+Chaat|street food||?
+Cutlet|snack||?
+Chakli|snack|Maharashtra|?
+Chana Jor Garam|street food||?
+Chivda|snack||?
+Chole bhature|snack||?
+Chole Kulche|snack|North India|?
+Dabeli|snack|Kutch, Gujarat|?
+Dal dhokli|snack|Rajasthan, Gujarat|?
+Dahi puri|street food|Mumbai|?
+Dahi vada|street food||?
+Dahibara Aludam|street food|Cuttack, Odisha|?
+Dhokla|snack|Gujarat|v
+Dosa|snack||?
+Flattened rice / Pohe|snack||?
+Fafda Jalebi|snack|Gujarat|?
+Gajar ka halwa|snack|Punjab|?
+Gajar ki barfi|snack||?
+Ganthiya|snack|Gujarat|?
+Gavvalu|snack|Andhra Pradesh|?
+Ghevar|snack|Rajasthan|?
+Ghugni|snack|Assam, Bengal, Bihar, Odisha|?
+Gujhia|snack||?
+Gulab jamun|snack||?
+Halva|snack||?
+Idli|snack|South India|?
+Indian-mix|snack|Odisha, Bengal|?
+Indian omelette|snack||n
+Jalebi|snack||?
+Jhalmuri|snack|Bengal|?
+Kachori|snack||?
+Kalathappam|snack|North Malabar, Kerala|?
+Kati roll|street food|Kolkata|?
+Kesari|snack|South India|?
+Khakhra|snack|Gujarat|v
+Khaman|snack|Gujarat|v
+Khandvi|snack|Gujarat, Maharashtra|?
+Kinnathappam|snack|North Malabar, Kerala|?
+Kosambari|snack|Udupi, Karnataka|?
+Laddoo|snack||?
+Lukhmi|snack|Hyderabad|n
+Maddur vada|snack|Karnataka|?
+Makka Poha|snack|Gujarat|?
+Malapua|snack||?
+Mangalore bajji|snack|Karnataka|?
+Masala puri|street food|Karnataka, Tamil Nadu|?
+Mirchi Bajji|snack|Andhra Pradesh, northern Karnataka|?
+Modak|snack|Maharashtra, Gujarat|?
+Momo|street food|Sikkim, Arunachal Pradesh|?
+Murukku|snack|Tamil Nadu|?
+Mysore pak|snack|Karnataka|?
+Misal Pav|street food|Pune, Maharashtra|?
+Namak para|snack||?
+Namkeen|snack|Indore, Ratlam|?
+Neyyappam|snack|Kerala|?
+Pakora|snack||?
+Pakwan|snack||?
+Palappam|snack|Kerala|?
+Paneer tikka|snack||v
+Panipuri|street food||?
+Papadam|snack||?
+Papri chaat|street food||?
+Paratha|snack|Punjab|?
+Parotta|snack||?
+Pav Bhaji|street food|Maharashtra|?
+Piyaju|snack||?
+Pohe (Maharashtrian)|snack|Maharashtra, Vidarbha|?
+Ponganalu|snack||?
+Poornalu|snack|Andhra Pradesh|?
+Pootharekulu|snack|East Godavari, Andhra Pradesh|?
+Potato chips|snack||?
+Puffed rice|snack||?
+Puffs|snack||?
+Punugulu|street food|Vijayawada, Andhra Pradesh|?
+Puran Poli|snack||?
+Puri|snack||?
+Puri bhaji|snack|North India|?
+Rava laddu|snack||?
+Ros omelette|snack|Goa|n
+Sabudana papad|street food||?
+Sabudana khichri|street food||?
+Sabudana vada|snack|Maharashtra|?
+Sakinalu|snack|Telangana|?
+Samosa|snack||?
+Sandige|snack||?
+Sarva Pindi|snack|Telangana|?
+Sev mamra|snack||?
+Shankarpali|snack||?
+Shrikhand|snack|Gujarat, Maharashtra|?
+Tele-bhaja|snack|Bengal|?
+Thalipeeth|snack|Maharashtra|?
+Upma|snack|South India|?
+Vada pav|street food|Maharashtra|v
+Vadai|snack|South India|?

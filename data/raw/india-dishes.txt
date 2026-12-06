@@ -1,0 +1,306 @@
+Machher Jhol|main|Assam|n
+Pork jarpaa jurpie|main|Tripura|n
+Chak-Hao Kheer|dessert|Manipur|v
+Galho|main|North East India|v
+Achari baingan|main||v
+Aloo gobi|main||v
+Aloo tikki|snack||v
+Aloo tuk|side||v
+Aloo matar|main||v
+Aloo kulcha|bread||v
+Aloo methi|side||v
+Aloo shimla mirch|side||v
+Baati|bread|Rajasthan|v
+Bhatura|bread||v
+Bhindi masala|side||v
+Biryani|rice||n
+Butter chicken, murgh mahal|main||n
+Chaat|street food||v
+Chana masala|main||v
+Chapati|bread||v
+Chicken rezala|main|Bhopal|n
+Chicken Tikka|main||n
+Chicken tikka masala|main||n
+Chole bhature|main||v
+Daal baati churma|main|Rajasthan|v
+Dal fara|snack||v
+Dal makhani (kali dal)|main||v
+Dalpuri|bread||v
+Dal tadka|main||v
+Dum aloo|main||v
+Poha|breakfast|Madhya Pradesh|v
+Fara|snack||v
+Aloo Phalliyaan|side||v
+Gajar Pak|dessert||v
+Gatte ki Sabzi|main||?
+Gajar matar aloo|side||v
+Gobhi matar|side||v
+Hari mutter ka nimona|main||v
+Imarti|dessert|North India|v
+Imarti with rabri|dessert||v
+Jalebi|dessert|North India|v
+Jalfrezi|main||v
+Kachori|snack|Rajasthan|v
+Kadai paneer|main||v
+Kadhi pakoda|main||v
+Karela bharta|side||v
+Katha meetha petha / kaddu halwa|dessert||v
+Kheer|dessert||v
+Khichdi|rice||v
+Kadhi and Khichdi|rice|Gujarat|v
+Khoya paneer|main||v
+Kofta|main||v
+Kulfi falooda|dessert||v
+Laapsi|dessert||v
+Lauki ke kofte|main||v
+Lauki ki bhaaji|side||v
+Litti chokha|bread||v
+Lobiya|main||v
+Makhaan ka kheer|dessert|Bihar|v
+Makki ki roti, sarson ka saag|bread||v
+Matar paneer|main||v
+Mathura peda|dessert||?
+Methi saag, chaulai saag|side|Central India|v
+Millet Lapsi|dessert||v
+Mirchi bada|snack|Jodhpur|v
+Missi roti|bread||v
+Mixed vegetable|side||v
+Moong dal ki Lapsi|dessert||v
+Murgh musallam|main||n
+Mushroom do pyaza|main||v
+Mushroom matar|main||v
+Naan|bread||v
+Naan Khatai|snack||v
+Navrattan korma|main||v
+Pakhala|rice|Odisha|v
+Palak paneer|main||v
+Paneer butter masala, paneer makhani|main||v
+Paneer tikka masala|main||v
+Pani puri|street food||?
+Panjeeri|dessert||v
+Papad|condiment||v
+Paratha|bread||v
+Patrode|snack||v
+Phirni|dessert||?
+Pinni|dessert|Punjab|v
+Rajma|main||v
+Ramatori bhaaji|side||?
+Samosa|snack||?
+Sattu ki roti|bread|Bihar|v
+Shahi paneer|main||v
+Shahi tukra|dessert||v
+Singhada Lapsi|dessert||v
+Sooji halwa (Suji Lapsi)|dessert||v
+Sweet pethas / kesar petha / pista petha|dessert||v
+Talit Macchi|main||n
+Tamatar Chaat|street food|Varanasi|v
+Tandoori Chicken|main|Punjab|n
+Tandoori Fish Tikka|main||n
+Ananas menaskai|main||v
+Attu|breakfast|Andhra Pradesh|v
+Kesari bat|dessert||v
+Avial|side||v
+Baida roti|snack||n
+Halwa|dessert|South India|v
+Bhajji|snack||v
+Bisi bele bath|main|Karnataka|v
+Bonda|snack||v
+Chettinadu Chicken|main||n
+Chicken 65|main||n
+Currivepillai sadam|rice|Tamil Nadu|v
+Dibba rotti|breakfast|Andhra Pradesh|v
+Dosa|breakfast||v
+Double ka meetha|dessert||?
+Ennai kathirikkai|condiment||v
+Goli bajje|snack||v
+Golichina Mamsam|main||n
+Hyderabadi biryani|rice|Hyderabad|n
+Idiyappam|breakfast||v
+Idli|breakfast||v
+Indian omelette|breakfast||?
+Kaara kozhambu|side|Tamil Nadu|v
+Kanji|rice||v
+Keerai koottu|side|Tamil Nadu|v
+Keerai masiyal|side||v
+Keerai poriyal|side||v
+Keerai sadam|rice|Tamil Nadu|v
+Kerala Beef Fry|main|Kerala|n
+Kodubale|snack||v
+Kolhapuri akkha masoor Dal|main|Kolhapur (Maharashtra)|v
+Koottu|side||v
+Kori rotti|main||?
+Kos kootu|side||v
+Koshambri|side|Karnataka|v
+Kothamali sadam|rice||v
+Kuzhakkattai|snack||v
+Kuzhambu|side||v
+Masala Dosa|breakfast||v
+Nandu omelette|breakfast||n
+Obbattu (holige, bobbattu, pooran-poli)|dessert|Karnataka, Andhra Pradesh, Maharashtra|v
+Olan|side|Kerala|v
+Pachadi|side||v
+Paniyaram, Paddu, Gunthapangnalu|breakfast||v
+Papadum|condiment||v
+Paravannam|dessert|Andhra Pradesh|v
+Parotta|bread|Kerala|v
+Paruppu sadam|rice||?
+Payasam|dessert||v
+Pesarattu|breakfast|Andhra Pradesh|v
+Pongal|breakfast||v
+Poriyal|side||v
+Puli sadam, Puliogre, Puliohara|breakfast||v
+Puttu|breakfast||v
+Ragi mudhe, Kali|main||v
+Rasam|side||v
+Sajjige|dessert||v
+Sakkara pongal|dessert||v
+Sambar|side||v
+Sandige, Vattral|snack|Karnataka|v
+Sevai|breakfast||?
+Sponge dosa|breakfast||v
+Thattai|snack||v
+Thayir sadam, mosaranna, perugannam|rice||v
+Theeyal|condiment|Kerala|v
+Thengai sadam|rice||v
+Uttapam|breakfast|Tamil Nadu|v
+Vada|snack||v
+Varuval|side||v
+Wheat upma, Uppittu|breakfast||v
+Yelumicham sadam, chitranna|rice||v
+Amti|side||?
+Bajri no rotlo|bread||v
+Batata Saung|side||v
+Barfi|dessert||v
+Basundi|dessert||v
+Bhakri|bread||?
+Bombil fry|main||n
+Chevdo|snack||?
+Cholafali|snack||?
+Chorafali|snack||?
+Daal Dhokli|main|Gujarat|v
+Dabeli|street food||v
+Dahi vada|snack||v
+Dalithoy|side||v
+Dhokla|snack||v
+Doodhpak|dessert||?
+Dudhi no halwo|dessert||?
+Dudhi muthiya|snack||v
+Gajar halwo|dessert||?
+Gatta curry|main||v
+Ghari|dessert|Surat|?
+Ghooghra|dessert||?
+Gud papdi|dessert||?
+Gulab jamun|dessert||?
+Halvasan|dessert||?
+Handwo|snack||?
+Jeera Aloo|side||v
+Juvar no rotlo|bread||?
+Kansar|dessert||?
+Karanji|dessert|Maharashtra|v
+Keri no ras|dessert||?
+Khakhra|snack|Gujarat|?
+Khandvi|snack||?
+Kombdi vade|main||n
+Kopra paak|dessert||?
+Koshimbir|side||?
+Kolim|main|Coastal Maharashtra|?
+Laddu|dessert||?
+Locha|main|Surat, Gujarat|?
+Malpua|dessert||?
+Methi na Gota|snack||?
+Modak|dessert|Maharashtra|v
+Mohanthal|dessert||?
+Chakri|snack||v
+Muthiya|snack|Gujarat|?
+Naralachi vadi|dessert|Konkan|?
+Oondees|breakfast||?
+Panipuri|street food||?
+Patra|snack||?
+Pav Bhaji|main||?
+Penda|dessert||?
+Pooran-poli|dessert||?
+Poori|bread||?
+Puri Bhaji|breakfast||?
+Rasya muthia|snack||?
+Sabudana Khichadi|snack||v
+Saath|dessert|Maharashtra|?
+Sev khamani|snack||?
+Sev tameta|main||?
+Shakarpara|snack||?
+Shankarpali|snack||?
+Shiro|dessert||?
+Shrikhand|dessert||?
+Sohan papdi|dessert||?
+Sukhdi|dessert||?
+Surnoli|breakfast||?
+Sutarfeni|dessert||?
+Thalipeeth|snack||?
+Thepla|bread||?
+Undhiyu|main|Gujarat|?
+Upmaa|breakfast||?
+Vada pav|street food||?
+Veg Kolhapuri|main||?
+Vindaloo|main|Goa|n
+Ghevar|dessert|Surat|?
+Lilva Kachori|snack||?
+Mag Dhokli|main||?
+Khichu|snack||?
+Farsi Puri|snack|Gujarat|?
+Khaman|snack|Gujarat|?
+Turiya Patra Vatana sabji|side||?
+Churma Ladoo|dessert||?
+Zunka|side||?
+Cheera Doi|breakfast|Bengal|v
+Daab chingri|main||n
+Dhup Pitha|dessert|Assam|?
+Gheela Pitha|dessert|Assam|?
+Hurum|breakfast|Assam|v
+Khar|side|Assam|v
+Kumol Sawul|breakfast|Assam|v
+Loskora|dessert||v
+Luchi|bread|Bengal|v
+Momo|street food||?
+Muri Naaru|dessert|Bengal|?
+Pani Tenga|condiment||?
+Sunga Pitha|dessert|Assam|?
+Alu Pitika|side||?
+Masor tenga|main|Assam|?
+Bengena Pitika|side|Assam|?
+Bilahi Maas|main|Assam|?
+Bora Sawul|breakfast|Assam|?
+Chhenagaja|dessert|Odisha|?
+Chhenapoda|dessert|Odisha|?
+Chingri malai curry|main|Bengal|n
+Dal|side||v
+Goja|dessert|Bengal|?
+Hando Guri|breakfast|Assam|?
+Haq Maas|main||n
+Horioh Maas|main||n
+Ilish Bhape|main|Eastern India|n
+Kabiraji|main|Eastern India|n
+Kharoli|condiment|Assam|?
+Khorisa|condiment|Assam|?
+Koldil Chicken|main|Assam|n
+Koldil Duck|main|Assam|n
+Konir Dom|main||?
+Lai Haq Maas|main||n
+Litti|bread|Bihar|?
+Masor Koni|main||n
+Masor Petu|main||n
+Mishti Chholar Dal|side|Bengal|v
+Mishti Doi|dessert|Bengal|?
+Ou tenga Maas|main||n
+Pani Pitha|dessert|Assam|?
+Pantua|dessert|Bengal|?
+Payokh|dessert||?
+Peda|dessert||?
+Prawn malai curry|main|Bengal|n
+Rasagola|dessert|Odisha, West Bengal|?
+Shondesh|dessert|Bengal|?
+Shukto|side|Bengal|?
+Sunga Pork|main||n
+Tenga Doi|side||?
+Til Pitha|dessert|Assam|?
+Bread pakora|snack||?
+Dhoper chop|snack||?
+Karela nu shak|side|Gujarat|?

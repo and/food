@@ -1,0 +1,71 @@
+Kiribath|breakfast||v
+Kiribath with mung beans|breakfast||v
+Lamprais|main|Dutch Burgher-influenced|n
+Kottu|street food|Colombo|?
+Hoppers (appa)|bread||?
+Egg hoppers|bread||n
+Milk hoppers|bread||?
+String hoppers|bread||?
+Vandu appa|dessert|Christian population|v
+Pani appa|dessert||v
+Kiri hodi|main||?
+Pittu|rice||v
+Babath|main|Sri Lankan Malay, Moors|n
+Ekor sop|main|Sri Lankan Malay|n
+Kool|main|Jaffna|n
+Sate|street food||?
+Nasi goreng|street food||?
+Mee goreng|street food||?
+Hot butter cuttlefish|main|Sri Lankan Chinese|n
+Chinese roll|snack||?
+Malay achcharu|condiment|Sri Lankan Malay|v
+Mallung|side||v
+Lunu miris|condiment||v
+Seeni sambol|condiment||?
+Pol sambol|condiment||n
+Gotukola sambal|condiment||v
+Vaalai kai sambal|condiment||?
+Parippu vade|snack||v
+Ulundu vade|snack||v
+Isso vade|snack||n
+Crab vade|snack||n
+Egg rolls|snack||?
+Fish patty|snack||n
+Fish buns|breakfast||n
+Vegetable roti|snack||v
+Fish roti|snack||n
+Cutlet|snack||?
+Pol roti|bread||v
+Spicy roti|bread||v
+Godamba roti|bread||v
+Kevum|dessert||v
+Konda kevum|dessert||v
+Moong kevum|dessert||v
+Athiraha|dessert||v
+Athirasa|dessert||v
+Handi kevum|dessert||v
+Aluwa|dessert||v
+Bolo fiado|dessert||?
+Bibikkan|dessert|coastal areas|v
+Kokis|snack||v
+Seenakku|dessert||v
+Undu walalu|dessert|Mathale|v
+Aggala|dessert||v
+Weli thalapa|dessert||v
+Aasmi|dessert||v
+Kalu dodol|dessert||v
+Watalappam|dessert|Malay|v
+Thala guli|dessert||v
+Kiri aluwa|dessert||v
+Buffalo curd with kithul treacle|dessert||v
+Sri Lankan Swiss roll|dessert||?
+Od iba|dessert||?
+Faluda|beverage||v
+Lime juice|beverage||v
+Passionfruit juice|beverage||v
+King coconut water|beverage||v
+Tea|beverage||v
+Toddy|beverage||v
+Arrack|beverage||v
+Wood apple juice|beverage||v
+Kirala juice|beverage||v

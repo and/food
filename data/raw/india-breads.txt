@@ -1,0 +1,61 @@
+Aloo paratha|bread||v
+Bobbatlu|bread|Telugu states, Karnataka|v
+Bakshalu|bread|Telugu states, Karnataka|v
+Obbattu|bread|Telugu states, Karnataka|v
+Batti|bread|Khandesh, Vidarbha, Nimad, South Gujarat|v
+Baati|bread|Rajasthan, Madhya Pradesh|v
+Bafla|bread|Malwa, Madhya Pradesh|v
+Bajre ki roti|bread||v
+Bakarkhani|bread||v
+Bhakri|bread|Maharashtra, Rajasthan, Gujarat, Goa, northern Karnataka|v
+Bhatoora|bread|North India|v
+Bhturu|bread|Himachal Pradesh|v
+Chakuli|bread|Odisha|v
+Chapati|bread||v
+Cheela|bread|North India|v
+Chikkolee|bread|southern Andhra Pradesh, Maharashtra|v
+Chhilka roti|bread|Jharkhand|v
+Charolia|bread||v
+Chili parotta|bread||v
+Dhebra|bread||v
+Kaak|bread||v
+Kachori|bread||v
+Kalonji naan|bread||v
+Khakhra|bread||v
+Kori rotti|bread|Tulu Nadu, coastal Karnataka|v
+Kulcha|bread||v
+Luchi|bread|Bengal|v
+Rumali roti|bread||v
+Makki ki roti|bread||v
+Naan|bread||v
+Keema naan|bread||n
+Butter naan|bread||v
+Paratha|bread|North India|v
+Porotta|bread|Kerala|v
+Pashti|bread||v
+Pathiri|bread||v
+Pesaha Appam|bread|Kerala|v
+Pesarattu|bread|Andhra Pradesh|v
+Minapa Rotte|bread|Andhra Pradesh|v
+Maggiga Rotte|bread|Andhra Pradesh|v
+Dibbha Rotte|bread|Andhra Pradesh|v
+Phitti|bread||v
+Phulka|bread||v
+Poee|bread|Goa|v
+Puran Poli|bread||v
+Puri|bread||v
+Pulla Attu|bread|Andhra Pradesh|v
+Radhaballabhi|bread||v
+Ragi dosa|bread||v
+Roti|bread||v
+Akki rotti|bread||v
+Jolada rotti|bread||v
+Ragi rotti|bread||v
+Rotlo|bread|Gujarat|v
+Sheermal|bread|Kashmir|v
+Taftan|bread|Uttar Pradesh|v
+Tandoori Roti|bread||v
+Thalipeeth|bread|Maharashtra|v
+Litti|bread|Bihar, Jharkhand, Uttar Pradesh, Madhesh|v
+Thepla|bread|Gujarat|v
+Rodga|bread|Vidarbha, Marathwada|v

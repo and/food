@@ -1,0 +1,64 @@
+Aloo Bhorta|side||?
+Begun Bhorta|side||?
+Lau Chingri|main||?
+Lal Shak bhaja|side||?
+Aam er achar|condiment||?
+Ruti|bread||?
+Shobji|side||?
+Bhuna Khichuri|rice||?
+Morog Polao|rice||?
+Kacchi Biriyani|rice||?
+Biryani|rice||?
+Panta bhat|rice||?
+Polao|rice||?
+Tehari|rice||?
+Chingri Malai curry|main||?
+Nodir Pangas Bhuna|main||?
+Horioh machh|main||?
+Ilish Bhaja|main||?
+Koi Macher Curry|main||?
+Machher Jhol|main||?
+Magur Macher Jhol|main||?
+Rui Bhaja|main||?
+Shing Macher Jhol|main||?
+Sorshe Ilish|main||?
+Shutki Bhuna|main||?
+Fulkopi diye Shing mach|main||?
+Beef Kala bhuna|main|Chittagong|?
+Beef Chui Jhal|main|Khulna|?
+Beef Curry|main||?
+Gorur Kolija Bhuna|main||?
+Gorur Vuri Bhaja|main||?
+Chicken roast|main||?
+Chicken Curry|main||?
+Mutton Curry|main||?
+Dal|side||?
+Haleem|main||?
+Mishti chholar dal|side||?
+MashKalai daal|side||?
+Borhani|beverage||?
+Lassi|beverage||?
+Faluda|beverage||?
+Malai Tea|beverage||?
+Bhapa pitha|dessert||?
+Nakshi Pitha|dessert||?
+Kuli Pitha|dessert||?
+Chomchom misty|dessert|Tangail|?
+Rasmalai|dessert|Cumilla|?
+Falooda|dessert||?
+Laddu|dessert||?
+Jilapi|dessert||?
+Mishti doi|dessert||?
+Muri laru|dessert||?
+Payesh|dessert||?
+Pera|dessert||?
+Roshogolla|dessert||?
+Shandesh|dessert||?
+Chotpoti|street food||?
+Fuchka|street food|Dhaka|?
+Bhelpuri|street food||?
+Dimer chop|street food||?
+Doi Fuchka|street food||?
+Jhalmuri|street food||?
+Mughlai paratha|bread||?
+Dal Puri|bread||?
